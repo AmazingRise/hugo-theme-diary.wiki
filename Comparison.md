@@ -1,5 +1,3 @@
-# Comparison
-
 There are some differences between the new version and the original version.
 
 ## New features
