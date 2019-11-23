@@ -1,5 +1,3 @@
-# Customization
-
 ## Change color scheme
 (From *theme*'s root directory) Go to `assets/scss/journal.scss`.
 
