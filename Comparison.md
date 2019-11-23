@@ -2,6 +2,16 @@
 
 There are some differences between the new version and the original version.
 
+## New features
+
+Features in this ported version:
+
+- Add support for gitalk.
+- Tag & category page appending more easily.
+- Customizable color scheme. (Some bug in original version, fixed.)
+- Firefox-friendly. (CSS issue in original version, fixed.)
+- `featured_image` url bug is fixed.
+
 ## Functions not implemented yet
 
 These functions are implemented in the ori., but not implemented yet here:
