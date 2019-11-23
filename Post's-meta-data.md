@@ -10,8 +10,13 @@ comment : false
 ```
 
 `date` is the post's publish date.(Optional)
+
 `description` will be shown in the index page as an abstract of the post.
+
 `featured_image` If featured_image presents, the image specified will show up in the post item, also, the feature image will show up in the detailed post's or page's page.
+
 `tags` is an array of tags.
+
 `categories` is a single element variable. So please don't add a racket outside it.
+
 `comment` if it is `false`, you will get a hint of "Comment diabled." in the bottom of the post.
