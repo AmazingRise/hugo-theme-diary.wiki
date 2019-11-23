@@ -27,6 +27,7 @@ Then add following lines behind:
 ```
 (Modify to suit your condition.)
 
+Notice: Gitalk will not shown in offline preview server.(Launched by `hugo server`)
 ### Disqus
 Hugo originally supports Disqus, and I added the disqus to the theme.
 
@@ -44,3 +45,16 @@ If some bugs happens, please feel free to open an issue or PR.
 Welcome to open an issue or Pull Request for adding a new comment service.
 
 If I'm free then, I will add it. :P
+
+## Disable the comment area
+### Disable the comment area in one post
+If you wanna to disable the comment area in a specific post, please add a line in the metadata area of the post:
+```
+comment : false
+```
+A more detailed description of the posts' meta data is [here](https://github.com/AmazingRise/hugo-theme-diary/wiki/Post's-meta-data).
+
+### Disable it globally
+Please remove the settings item referred in "Add comment area".
+
+The comment area will not be shown.
