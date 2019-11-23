@@ -1,4 +1,3 @@
-# Tag & Category Index
 
 This theme originally supports two kind of taxonomy page: tag index and category index.
 
