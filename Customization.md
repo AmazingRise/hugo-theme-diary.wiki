@@ -58,3 +58,13 @@ A more detailed description of the posts' meta data is [here](https://github.com
 Please remove the settings item referred in "Add comment area".
 
 The comment area will not be shown.
+
+## Add Google Analytics
+
+Please add this line to your site's "config.toml":
+
+```
+googleAnalytics = "UA-123-45"
+```
+
+UA-123-45 is your Google Analytics code. Please modify it to your own Analytics code.
