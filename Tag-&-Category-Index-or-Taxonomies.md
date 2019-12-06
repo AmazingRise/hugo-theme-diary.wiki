@@ -1,3 +1,6 @@
+**Notice:An update of sidebar is coming soon.(Details in [Projects](https://github.com/AmazingRise/hugo-theme-diary/projects/3))**
+
+**Then you can customize the sidebar!**
 
 This theme originally supports two kind of taxonomy page: tag index and category index.
 
