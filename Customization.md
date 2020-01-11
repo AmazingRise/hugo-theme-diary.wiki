@@ -86,3 +86,13 @@ googleAnalytics = "UA-123-45"
 ```
 
 UA-123-45 is your Google Analytics code. Please modify it to your own Analytics code.
+
+## Add Google Site Verification
+
+Please add this line to your site's "config.toml":
+
+```
+googleSiteVerification = "xxxx-xxxx"
+```
+
+xxxx-xxxx is your Google Site Verification code. Please modify it to your own code.
