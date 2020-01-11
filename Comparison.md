@@ -15,17 +15,14 @@ Features in this ported version:
 These functions are implemented in the ori., but not implemented yet here:
 
 - Archive page.
-- RSS feed.
+- *RSS feed.
 
 These functions are neither implemented in the ori. nor the newer:
 
-(The item with * means a new feature introducing in the near future. For details, click [here](https://github.com/AmazingRise/hugo-theme-diary/projects/3).)
+- *A themed 404 page.
+- *Table of contents.
 
-- \*Selection highlight color following the color scheme.
-- \*Code highlight.
-- A themed 404 page.
-- `truncate_len` not implemented yet.
-- Table of contents.
+(The item with * means a new feature introducing in the near future. For details, click [here](https://github.com/AmazingRise/hugo-theme-diary/projects/).)
 
 ## Difference in this new version
 
