@@ -25,6 +25,18 @@ weight = 1
 ```
 Note: `weight` is the priority of each item. **The lowest the weight is, the higher the priority is.**
 
+## Enable Table of Contents
+
+It is an experimental feature.
+Add `toc=true` to the section of `[param]` in your `config.toml`.
+Then you will see the `table of contents`.
+
+While in PC view, it is on the right sidebar.
+In mobile view, it is in the drawer.
+
+This function is still in development.
+(Sure, it means very ugly ;) )
+
 ## Enable or disable comment area
 ### Enabling
 #### Gitalk
