@@ -20,7 +20,6 @@ These functions are implemented in the ori., but not implemented yet here:
 These functions are neither implemented in the ori. nor the newer:
 
 - *A themed 404 page.
-- *Table of contents.
 
 (The item with * means a new feature introducing in the near future. For details, click [here](https://github.com/AmazingRise/hugo-theme-diary/projects/).)
 
