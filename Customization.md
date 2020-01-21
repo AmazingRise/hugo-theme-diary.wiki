@@ -27,7 +27,7 @@ Note: `weight` is the priority of each item. **The lowest the weight is, the hig
 
 ## Disable Table of Contents
 
-Add `toc=false` to the section of `[param]` in your `config.toml`.
+Add `disableToC=true` to the section of `[param]` in your `config.toml`.
 Then you will not see the `table of contents`.
 
 ## Enable or disable comment area
