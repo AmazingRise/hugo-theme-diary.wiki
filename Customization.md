@@ -61,6 +61,17 @@ To add a disqus comment service, please add a line to `config.toml` in the root 
 disqusShortname = "Your disqus short name."
 ```
 
+#### LiveRe!
+
+Edit your `config.toml` in the hugo website's root directory.
+
+Add the following line to the section `[params]`
+```
+livereId = "xxxx"
+```
+
+"xxxx" stands for the value of `data-uid` in your LiveRe HTML code.
+
 #### Other comment service
 
 Welcome to open an issue or Pull Request for adding a new comment service.
