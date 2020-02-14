@@ -4,11 +4,12 @@ There are some differences between the new version and the original version.
 
 Features in this ported version:
 
-- Add support for gitalk.
+- Add support for Gitalk, LiveRe, and Valine comment service.
 - Tag & category page appending more easily.
 - Customizable color scheme. (Some bug in original version, fixed.)
 - Firefox-friendly. (CSS issue in original version, fixed.)
 - `featured_image` url bug is fixed.
+- A simple `Table of Contents`.
 
 ## Functions not implemented yet
 
