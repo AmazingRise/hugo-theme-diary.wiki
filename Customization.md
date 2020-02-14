@@ -31,6 +31,13 @@ Add `disableToC=true` to the section of `[param]` in your `config.toml`.
 Then you will not see the `table of contents`.
 
 ## Enable or disable comment area
+
+Now, this theme support these comment service:
+- LiveRe
+- Gitalk
+- Disqus
+- Valine
+
 ### Enabling
 #### Gitalk
 Edit your `config.toml` in the hugo website's root directory.
@@ -71,6 +78,23 @@ livereId = "xxxx"
 ```
 
 "xxxx" stands for the value of `data-uid` in your LiveRe HTML code.
+
+#### Valine
+Edit your `config.toml` in the hugo website's root directory.
+
+Add the following line to the section `[params]`
+```
+enableValine = true
+```
+Then add following lines behind:
+```
+[params.valine]
+  appId = "Your app ID of leancloud"
+  appKey = "Your app key of leancloud"
+  avator = "avator type"
+```
+
+`avator` is optional. For details, [click here](https://valine.js.org/avatar.html).
 
 #### Other comment service
 
