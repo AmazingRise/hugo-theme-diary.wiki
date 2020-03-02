@@ -9,3 +9,6 @@ url = "/index.xml"
 name = "RSS Feed"
 weight = 4
 ```
+
+**Notice: RSS Feed only generate the very lastest 10 posts.**
+(You can edit `/index.rss.xml` by yourself to change this limit.)
