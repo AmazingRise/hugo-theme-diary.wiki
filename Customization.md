@@ -126,7 +126,7 @@ If I'm free then, I will add it. :P
 ### Disabling
 #### Disable the comment area in one post
 If you wanna to disable the comment area in a specific post, please add a line in the metadata area of the post:
-```toml
+```
 comment : false
 ```
 A more detailed description of the posts' meta data is [here](https://github.com/AmazingRise/hugo-theme-diary/wiki/Post's-meta-data).
