@@ -15,7 +15,6 @@ Features in this ported version:
 
 These functions are implemented in the ori., but not implemented yet here:
 
-- Archive page.
 - *RSS feed.
 
 These functions are neither implemented in the ori. nor the newer:
