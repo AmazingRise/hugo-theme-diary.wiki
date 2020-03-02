@@ -13,10 +13,6 @@ Features in this ported version:
 
 ## Functions not implemented yet
 
-These functions are implemented in the ori., but not implemented yet here:
-
-- *RSS feed.
-
 These functions are neither implemented in the ori. nor the newer:
 
 - *A themed 404 page.
