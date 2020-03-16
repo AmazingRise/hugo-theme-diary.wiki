@@ -18,6 +18,7 @@ comment : false
 `tags` is an array of tags.
 
 `categories` is a single element variable. So please don't add a racket outside it.
-(If you make it an array like `["Life"]`, it is also okay. But it will result in some small issues.)
+
+*(If you make it an array like `["Life"]`, it is also okay. But it will result in some small issues.)*
 
 `comment` if it is `false`, you will get a hint of "Comment diabled." in the bottom of the post.
