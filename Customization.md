@@ -1,3 +1,11 @@
+## About Copyright
+
+This theme is under MIT license, that means users have correspoding rights and obligations.
+
+According to this license, you should **keep the copyright declaration of theme makers** at the footer.
+
+Thank you for your support!
+
 ## Table of Contents
 
 * [Change color scheme](https://github.com/AmazingRise/hugo-theme-diary/wiki/Customization#change-color-scheme)
