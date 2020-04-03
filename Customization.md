@@ -43,7 +43,15 @@ $sans-preferred-font-list: "Montserrat", "Roboto", "Source Sans Pro",
   "Helvetica", $default-font-list;
 ```
 
-Notice: Fonts' name is referred from Google Fonts.
+And don't forget to modify `/layouts/partials/head.html`:
+
+```html
+<script>
+  loadCSS("https://fonts.googleapis.com/css?family=Lora|Montserrat|Fira+Mono|Noto+Serif+SC|Material+Icons");
+</script>
+```
+
+Modify your font, and don't forget to replace `Space` with `+`.
 
 ## Customize sidebar
 The items in the sidebar should be added manully.
