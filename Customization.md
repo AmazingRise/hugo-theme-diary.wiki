@@ -8,8 +8,6 @@ Thank you for your support!
 
 ## Table of Contents
 
-**For enabling and disabling some features** (such as "Comment area"), **please visit [Enabling-and-Disabling-Features](https://github.com/AmazingRise/hugo-theme-diary/wiki/Enabling-and-Disabling-Features).**
-
 * [Change color scheme](https://github.com/AmazingRise/hugo-theme-diary/wiki/Customization#change-color-scheme)
 
 * [Change font scheme](https://github.com/AmazingRise/hugo-theme-diary/wiki/Customization#change-default-font-scheme)
