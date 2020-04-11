@@ -1,28 +1,3 @@
-## Table Of Contents
-
-* [Disable Table of Contents](https://github.com/AmazingRise/hugo-theme-diary/wiki/Enabling-and-Disabling-Features#disable-table-of-contents)
-
-* [Disable Dark Mode](https://github.com/AmazingRise/hugo-theme-diary/wiki/Enabling-and-Disabling-Features#disable-dark-mode)
-
-* [Add or disable comment area](https://github.com/AmazingRise/hugo-theme-diary/wiki/Enabling-and-Disabling-Features#add-comment-area)
-
-## Disable Table of Contents
-
-### Globally
-
-Add `disableToC=true` to the section of `[param]` in your `config.toml`.
-Then you will not see it.
-
-### Apply for single page
-
-Add `disableToC: true` in the front matter of the page.
-Then you will disable it in the very page.
-
-## Disable Dark Mode
-
-Add `disableDarkMode=true` to the section of `[param]` in your `config.toml`.
-Then you will not see it.
-
 ## Enable or disable comment area
 
 Now, this theme support these comment service:
