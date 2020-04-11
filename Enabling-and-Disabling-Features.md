@@ -1,10 +1,10 @@
 ## Table Of Contents
 
-* [Disable Table of Contents](https://github.com/AmazingRise/hugo-theme-diary/wiki/Customization#disable-table-of-contents)
+* [Disable Table of Contents](https://github.com/AmazingRise/hugo-theme-diary/wiki/Enabling-and-Disabling-Features#disable-table-of-contents)
 
-* [Disable Dark Mode](https://github.com/AmazingRise/hugo-theme-diary/wiki/Customization#disable-dark-mode)
+* [Disable Dark Mode](https://github.com/AmazingRise/hugo-theme-diary/wiki/Enabling-and-Disabling-Features#disable-dark-mode)
 
-* [Add or disable comment area](https://github.com/AmazingRise/hugo-theme-diary/wiki/Customization#add-comment-area)
+* [Add or disable comment area](https://github.com/AmazingRise/hugo-theme-diary/wiki/Enabling-and-Disabling-Features#add-comment-area)
 
 ## Disable Table of Contents
 
