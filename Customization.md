@@ -109,4 +109,6 @@ googleSearchCode = "Your Search Code"
 
 If the setting is correct, you will see a Google Search box on the right side of PC view, as well as in the drawer menu in Mobile view.
 
+If you want to remove this, just remove `googleSearchCode` from `config.toml`.
+
 **Notice: This search box only appears in homepage.**
