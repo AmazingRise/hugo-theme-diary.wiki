@@ -17,6 +17,8 @@ Thank you for your support!
 * [Add Google Analytics and Site Verification](https://github.com/AmazingRise/hugo-theme-diary/wiki/Customization#add-google-analytics)
 * [Add Google Search Box on your site](https://github.com/AmazingRise/hugo-theme-diary/wiki/Customization#add-google-search-box-on-your-site)
 
+* [Add Favicon](https://github.com/AmazingRise/hugo-theme-diary/wiki/Customization#add-favicon)
+
 ## Change color scheme
 (From *theme*'s root directory) Go to `assets/scss/journal.scss`.
 
@@ -112,3 +114,11 @@ If the setting is correct, you will see a Google Search box on the right side of
 If you want to remove this, just remove `googleSearchCode` from `config.toml`.
 
 **Notice: This search box only appears in homepage.**
+
+## Add favicon
+
+Add it to your site's `config.toml`:
+```toml
+[params]
+favicon = "Your Favicon Address"
+```
