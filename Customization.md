@@ -38,6 +38,8 @@ You can see the new color scheme now.
 
 ## Change default font scheme
 
+**NOTE:** This customization **ONLY works in Hugo Extended**, too. The reason is [told above](https://github.com/AmazingRise/hugo-theme-diary/wiki/Customization#change-color-scheme).
+
 Edit `/assets/scss/journal.scss`.
 Then you can find font scheme in the first page:
 ```scss
