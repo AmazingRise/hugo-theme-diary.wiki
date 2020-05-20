@@ -22,6 +22,10 @@ Thank you for your support!
 * [About Highlight](https://github.com/AmazingRise/hugo-theme-diary/wiki/Customization#about-highlight)
 
 ## Change color scheme
+
+**NOTE:** The customization of color scheme only works in Hugo Extended. Because normal Hugo **cannot compile `scss` files.**
+> To see if your Hugo is Extended, please enter `hugo version` in command prompt, you will see `extended` in the output.
+
 (From *theme*'s root directory) Go to `assets/scss/journal.scss`.
 
 And modify the color value in the first line.
