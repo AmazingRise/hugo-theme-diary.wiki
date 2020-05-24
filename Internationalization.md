@@ -6,6 +6,6 @@ To change default language of this theme, please add this line to your site's `c
 DefaultContentLanguage = "en"
 ```
 
-At present, we support English(`en`), French(`fr`), and Chinese(`zh-CN` and `zh-TW`).
+At present, we support English(`en`), French(`fr`), and Chinese(`zh` and `zh-hant`).
 
 **NOTE:** This configuration doesn't apply to sidebar. To customize sidebar, please visit [here](https://github.com/AmazingRise/hugo-theme-diary/wiki/Customization#customize-sidebar).
