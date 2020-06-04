@@ -26,15 +26,15 @@ Then add following lines behind:
 
 Notice: Gitalk will not shown in offline preview server.(Launched by `hugo server`)
 #### Disqus
-Hugo originally supports Disqus, and I added the disqus to the theme.
 
-But due to my network environment, I haven't had it tested.
-
-To add a disqus comment service, please add a line to `config.toml` in the root directory:
+To add a disqus comment service, please add a line to `config.toml` in the root directory, under `[params]`:
 
 ```toml
+[params]
 disqusShortname = "Your disqus short name."
 ```
+
+Thanks for [nicholaskajoh](https://github.com/AmazingRise/hugo-theme-diary/issues/51) and [jenlky](https://github.com/AmazingRise/hugo-theme-diary/issues/42)'s feedback.
 
 #### LiveRe!
 
