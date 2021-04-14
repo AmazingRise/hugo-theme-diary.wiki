@@ -5,6 +5,7 @@ Now, this theme support these comment service:
 - Gitalk
 - Disqus
 - Valine
+- Twikoo
 
 ### Enabling
 #### Gitalk
@@ -64,11 +65,23 @@ Then add following lines behind:
 
 `avator` is optional. For details, [click here](https://valine.js.org/avatar.html).
 
+#### Twikoo
+
+Edit your `config.toml` in the hugo website's root directory.
+
+Add the following line to the section `[params]`
+```toml
+enableTwikoo = true
+twikooEnvId = "twikoo-YourEnvId"
+```
+
+Replace YourEnvId with your actual environment id.
+
 #### Other comment service
 
 Welcome to open an issue or Pull Request for adding a new comment service.
 
-If I'm free then, I will add it. :P
+If I'm free then, I will add it. 
 
 ---
 
