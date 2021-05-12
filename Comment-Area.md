@@ -77,6 +77,12 @@ twikooEnvId = "twikoo-YourEnvId"
 
 Replace YourEnvId with your actual environment id.
 
+If your Tencent Cloud Environment is deployed in Guangzhou server, don't forget to add this:
+
+```toml
+twikooRegion = "ap-guangzhou"
+```
+
 #### Other comment service
 
 Welcome to open an issue or Pull Request for adding a new comment service.
