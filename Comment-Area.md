@@ -6,6 +6,7 @@ Now, this theme support these comment service:
 - Disqus
 - Valine
 - Twikoo
+- Waline
 
 ### Enabling
 #### Gitalk
@@ -82,6 +83,17 @@ If your Tencent Cloud Environment is deployed in Guangzhou server, don't forget 
 ```toml
 twikooRegion = "ap-guangzhou"
 ```
+
+#### Waline
+
+Edit your `config.toml` in the hugo website's root directory.
+
+Add the following line to the section `[params]`
+```toml
+walineServer = "https://yourappaddress.vercel.app"
+```
+
+`walineServer` is corresponding to `serverURL`.
 
 #### Other comment service
 
