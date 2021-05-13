@@ -1,3 +1,19 @@
+## Centering
+
+To post a centering image, you can:
+
+```markdown
+<center>
+
+![](search_result.jpg)
+
+</center>
+```
+
+**NOTE:** The blank lines matter, don't remove them.
+
+## Resizing or more ...
+
 Inspired by [this issue](https://github.com/AmazingRise/hugo-theme-diary/issues/55), I ported a shortcode from [cupper-hugo-theme](https://github.com/zwbetz-gh/cupper-hugo-theme).
 Thanks for [zwbetz-gh](https://github.com/zwbetz-gh)'s code.
 
