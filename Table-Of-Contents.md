@@ -12,11 +12,13 @@ Then you will disable it in the very page.
 
 ## ~ToC auto collapse~
 
-After 1.3.0, I've removed this function.
+After 1.3.0, I've disabled this function by default.
 
 To enable this (not recommended), please add `enableAutoCollapse=true` to the section of `[param]` in your site's `config.toml`.
 
-**NOTE:** This function relies on jQuery, which goes with terrible performance.
+**NOTE:** This function relies on jQuery, which goes with **terrible** performance.
+
+---
 
 For old users (version < 1.3.0), this function is enabled by default.
 
