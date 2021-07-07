@@ -1,4 +1,4 @@
-## Enable or disable comment area
+## Enable or disable comment
 
 Now, this theme support these comment service:
 - LiveRe
@@ -104,14 +104,14 @@ If I'm free then, I will add it.
 ---
 
 ### Disabling
-#### Disable the comment area in one post
-If you wanna to disable the comment area in a specific post, please add a line in the metadata area of the post:
+#### Disable the comment in one post
+If you wanna to disable the comment in a specific post, please add a line in the metadata area of the post:
 ```
 comment : false
 ```
 A more detailed description of the posts' meta data is [here](https://github.com/AmazingRise/hugo-theme-diary/wiki/Post's-meta-data).
 
 #### Disable it globally
-Please remove the settings item referred in "Add comment area".
+Please remove the settings item referred in "Add comment".
 
 The comment area will not be shown.
