@@ -8,6 +8,12 @@ Now, this theme support these comment service:
 - Twikoo
 - Waline
 
+### Customizing existing comment service
+
+The code of comment services is located at `/themes/diary/layouts/partials/journal.html`.
+
+It's messy, and I will fix it in the near future. ;)
+
 ### Enabling
 #### Gitalk
 Edit your `config.toml` in the hugo website's root directory.
