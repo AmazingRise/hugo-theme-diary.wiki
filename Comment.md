@@ -4,9 +4,9 @@ Now, this theme support these comment service:
 - LiveRe
 - Gitalk
 - Disqus
-- Valine
 - Twikoo
 - Waline
+- Utterances
 
 ### Customizing existing comment service
 
@@ -79,6 +79,25 @@ walineServer = "https://yourappaddress.vercel.app"
 ```
 
 `walineServer` is corresponding to `serverURL`.
+
+#### Utterances
+
+Edit your `config.toml` in the hugo website's root directory.
+
+Add the following line to the section `[params]`
+```toml
+enableUtterances = true
+```
+
+And add a new section named `params.utterances`, like this:
+
+```toml
+[params.utterances]
+repo="your repo"
+term="[ENTER TERM HERE]"
+label="your label"
+theme="github-light"
+```
 
 #### Other
 
