@@ -80,11 +80,11 @@ walineServer = "https://yourappaddress.vercel.app"
 
 `walineServer` is corresponding to `serverURL`.
 
-#### Other comment service
+#### Other
 
-Welcome to open an issue or Pull Request for adding a new comment service.
+To add other services, you can edit `./layouts/partials/comment.html` and `./layouts/partials/head.html` by yourself.
 
-If I'm free then, I will add it. 
+And you can also open an issue, reminding me to add a feature.
 
 ---
 
