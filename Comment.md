@@ -10,10 +10,6 @@ Now, this theme support these comment service:
 
 ### Customizing existing comment service
 
-The code of comment services is located at `/themes/diary/layouts/partials/journal.html`.
-
-It's messy, and I will fix it in the near future. ;)
-
 ### Enabling
 #### Gitalk
 Edit your `config.toml` in the hugo website's root directory.
@@ -54,23 +50,6 @@ livereId = "xxxx"
 ```
 
 "xxxx" stands for the value of `data-uid` in your LiveRe HTML code.
-
-#### Valine
-Edit your `config.toml` in the hugo website's root directory.
-
-Add the following line to the section `[params]`
-```toml
-enableValine = true
-```
-Then add following lines behind:
-```toml
-[params.valine]
-  appId = "Your app ID of leancloud"
-  appKey = "Your app key of leancloud"
-  avator = "avator type"
-```
-
-`avator` is optional. For details, [click here](https://valine.js.org/avatar.html).
 
 #### Twikoo
 
