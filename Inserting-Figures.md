@@ -23,7 +23,7 @@ To enable raw HTML support in Hugo, please configure your `config.toml`:
     unsafe = true
 ```
 
-Please don't raise issues on this. You can give a feedback to Hugo's Markdown renderer, `GoldMark`.
+And don't raise issues on this, please. Because it's implemented by Hugo. You can give a feedback to Hugo's Markdown renderer, `GoldMark`.
 
 ## Resizing or more ...
 
