@@ -14,7 +14,7 @@
   * [Google Search Intergration](https://github.com/AmazingRise/hugo-theme-diary/wiki/Customization#add-google-search-box-on-your-site)
 - Writing
   * [Meta Data](https://github.com/AmazingRise/hugo-theme-diary/wiki/Post's-meta-data)
-  * [LaTeX Support](https://github.com/AmazingRise/hugo-theme-diary/wiki/MathJax)
+  * [LaTeX Support](https://github.com/AmazingRise/hugo-theme-diary/wiki/LaTeX-Support)
   * [RSS Feed](https://github.com/AmazingRise/hugo-theme-diary/wiki/RSS-Feed)
   * [Inserting Figures](https://github.com/AmazingRise/hugo-theme-diary/wiki/Inserting-Figures)
 - Styling
