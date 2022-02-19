@@ -13,7 +13,7 @@ Thank you for your support!
 * [Change font scheme](https://github.com/AmazingRise/hugo-theme-diary/wiki/Customization#change-default-font-scheme)
 
 * [Customize sidebar](https://github.com/AmazingRise/hugo-theme-diary/wiki/Customization#customize-sidebar)
-
+* [Add Cloudflare Web Analytics](https://github.com/AmazingRise/hugo-theme-diary/wiki/Customization#add-cloudflare-web-analytics)
 * [Add Google Analytics and Site Verification](https://github.com/AmazingRise/hugo-theme-diary/wiki/Customization#add-google-analytics)
 * [Add Google Search Box on your site](https://github.com/AmazingRise/hugo-theme-diary/wiki/Customization#add-google-search-box-on-your-site)
 
@@ -80,6 +80,15 @@ name = "Archive"
 weight = 1
 ```
 Note: `weight` is the priority of each item. **The lowest the weight is, the higher the priority is.**
+
+## Add Cloudflare Web Analytics
+
+Please add this line to your site's "config.toml":
+
+```toml
+[params]
+cloudflareToken = "your cloudflare web analytics token"
+```
 
 ## Add Google Analytics
 
