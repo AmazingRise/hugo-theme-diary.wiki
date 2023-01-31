@@ -7,6 +7,7 @@ tags: [Primer, todo]
 featured_image: "/images/notebook.jpg"
 categories: Todo
 comment : false
+hidden: false
 ```
 
 `date` is the post's publish date.(Optional)
@@ -22,3 +23,5 @@ comment : false
 *(If you make it an array like `["Life"]`, it is also okay. But it will result in some small issues.)*
 
 `comment` if it is `false`, you will get a hint of "Comment diabled." in the bottom of the post.
+
+`hidden`, when it is `true`, the post will be hidden in index page.
