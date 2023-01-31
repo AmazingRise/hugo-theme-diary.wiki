@@ -24,4 +24,4 @@ hidden: false
 
 `comment` if it is `false`, you will get a hint of "Comment diabled." in the bottom of the post.
 
-`hidden`, when it is `true`, the post will be hidden in index page.
+`hidden`, when it is `true`, the post will be hidden from your homepage.
