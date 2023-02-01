@@ -1,16 +1,17 @@
-## Enable or disable comment
+## Commenting
 
-Now, this theme support these comment service:
+We support these comment systems:
+
 - LiveRe
 - Gitalk
+- Giscus
 - Disqus
 - Twikoo
 - Waline
 - Utterances
 
-### Customizing existing comment service
+### Configuration
 
-### Enabling
 #### Gitalk
 Edit your `config.toml` in the hugo website's root directory.
 
@@ -107,15 +108,18 @@ And you can also open an issue, reminding me to add a feature.
 
 ---
 
-### Disabling
-#### Disable the comment in one post
-If you wanna to disable the comment in a specific post, please add a line in the metadata area of the post:
+### Disable commenting
+
+#### Disable commenting for one post
+
+If you want to disable the comment in a specific post, please add this line to the post's frontmatter:
+
 ```
 comment : false
 ```
-A more detailed description of the posts' meta data is [here](https://github.com/AmazingRise/hugo-theme-diary/wiki/Post's-meta-data).
 
-#### Disable it globally
-Please remove the settings item referred in "Add comment".
+For details about frontmatter, pleaes visit [here](https://github.com/AmazingRise/hugo-theme-diary/wiki/Post's-meta-data).
 
-The comment area will not be shown.
+#### Disable globally
+
+Just remove the configurations about commenting in `config.toml`.
