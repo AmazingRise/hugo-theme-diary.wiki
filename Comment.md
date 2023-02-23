@@ -31,7 +31,7 @@ Notice: Gitalk will not be shown in local preview.
 
 Edit your `config.toml` in the hugo website's root directory.
 
-```
+```toml
 enableGiscus = true
 [params.giscus]
     data_repo="username/repo"
