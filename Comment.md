@@ -1,11 +1,11 @@
 ## Commenting
 
-We support these comment systems:
+Supported commenting services:
 
-- LiveRe
 - Gitalk
 - Giscus
 - Disqus
+- LiveRe
 - Twikoo
 - Waline
 - Utterances
@@ -13,29 +13,50 @@ We support these comment systems:
 ### Configuration
 
 #### Gitalk
+
 Edit your `config.toml` in the hugo website's root directory.
 
-Add the following line to the section `[params]`
 ```toml
 enableGitalk = true
-```
-Then add following lines behind:
-```toml
 [params.gitalk]
   owner = "user"
   repo = "repo name"
   client_id = "your client id"
   client_secret = "your client secret"
 ```
-(Modify to suit your condition.)
 
-Notice: Gitalk will not shown in offline preview server.(Launched by `hugo server`)
+Notice: Gitalk will not be shown in local preview.
+
+#### Giscus
+
+Edit your `config.toml` in the hugo website's root directory.
+
+```
+enableGiscus = true
+[params.giscus]
+    data_repo="username/repo"
+    data-repo-id="**************************"    
+    data_category="General"
+    data_category_id="*********************"
+    data_mapping="pathname"
+    data_strict="0"
+    data_reactions_enabled="1"
+    data_emit_metadata="0"
+    data_input_position="bottom"
+    data_theme="preferred_color_scheme"
+    data_lang="en"
+    crossorigin="anonymous"
+```
+
+**NOTE:** The value of `data_theme` will be overridden to `dark` when applying dark theme via dark theme switch.
+
+Thanks shinyzhu for Gisqus's integration.
+
 #### Disqus
 
-To add a disqus comment service, please add a line to `config.toml` in the root directory, under `[params]`:
+To integrate Disqus, please add a line to `config.toml` in the root directory:
 
 ```toml
-[params]
 disqusShortname = "Your disqus short name."
 ```
 
